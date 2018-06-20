@@ -1,6 +1,0 @@
-# Another Page
-
-* Hello
-* Hello
-
-***
